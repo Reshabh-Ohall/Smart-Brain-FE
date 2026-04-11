@@ -1,0 +1,49 @@
+:root {
+  font-family: Courier New, monospace;
+  line-height: 1.5;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(89deg, #FF5EDF 0%, #04C8DE 100%);
+  position: relative; /* Ensure background stays behind particles */
+  z-index: 1; /* Ensure gradient is above particles */
+}
+
+a {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  position: relative;
+  overflow-x: hidden; /* Prevent horizontal scroll from particles */
+  overflow-y: auto; /* Allow vertical scrolling */
+}
+
+.Particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
